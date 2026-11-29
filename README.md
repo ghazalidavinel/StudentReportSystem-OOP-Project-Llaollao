@@ -1,14 +1,16 @@
 # StudentReportSystem
 
 ## Project Goals
-Tujuan aplikasi, misal: aplikasi untuk mengelola data buku perpustakaan.
+-------
 
 ## Team Members
-- Nama 1 - Team Leader
-- Nama 2 - GUI
-- Nama 3 - File handling
+- Ghazali Davin El (2514419)
+- Ibrahim MD (2515313)
+- Nurdhaniyah Soffia Binti Mohd Azri (2510524)
+- Nurin Izzati Binti Nor Shahfizan (2510624)
+- Nurun Nuha Binti Abdullah (2510480)
 
 ## How to Run
-1. Clone repo ini
-2. Buka di IDE
-3. Jalankan file Main
+1. ---
+2. ---
+3. ---
