@@ -1,5 +1,4 @@
-# StudentReportSystem-OOP-Project-Llaollao
-# Nama Project
+# StudentReportSystem
 
 ## Project Goals
 Tujuan aplikasi, misal: aplikasi untuk mengelola data buku perpustakaan.
