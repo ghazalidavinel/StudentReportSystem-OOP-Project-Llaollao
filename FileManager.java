@@ -5,25 +5,17 @@ import java.io.FileWriter;
 import java.io.IOException;
 import java.util.ArrayList;
 
-/**
- * FileManager - saves and loads users and students to/from .txt files.
- *
- * File formats (one record per line, fields separated by '|'):
- *   users.txt    -> username|password|role
- *   students.txt -> id|name|email|program|gpa|attendance
- *
- * Author: Ibrahim (Member 5 - File & Main Integrator)
- */
+
 public class FileManager {
 
-    // ===== Attributes =====
+    
     private static final String SEPARATOR = "|";
     private static final String SPLIT_REGEX = "\\|";
 
     private final String studentFile;
     private final String userFile;
 
-    // ===== Constructors =====ibrhim
+    
     public FileManager() {
         this("students.txt", "users.txt");
     }
@@ -33,7 +25,7 @@ public class FileManager {
         this.userFile = userFile;
     }
 
-    // ===== Getters =====
+    
     public String getStudentFile() {
         return studentFile;
     }
@@ -42,7 +34,7 @@ public class FileManager {
         return userFile;
     }
 
-    // ===== Students =====
+    
     public boolean saveStudents(ArrayList<Student> students) {
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(studentFile))) {
             for (Student s : students) {
@@ -90,7 +82,7 @@ public class FileManager {
         return students;
     }
 
-    // ===== Users =====
+    
     public boolean saveUsers(ArrayList<User> users) {
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(userFile))) {
             for (User u : users) {
@@ -128,7 +120,7 @@ public class FileManager {
         return users;
     }
 
-    // ===== Helper =====
+    
     /** Stops a '|' typed by the user from breaking the file format. */
     private String clean(String text) {
         return text == null ? "" : text.replace(SEPARATOR, "/");
