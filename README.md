@@ -44,20 +44,18 @@ StudentReportSystem/
 ```
 
 ## How to Run
-1. Make sure the **JDK (version 11 or above)** is installed on your computer.
-2. Clone this repository:
-   ```bash
-   git clone https://github.com/ghazalidavinel/StudentReportSystem-OOP-Project-Llaollao.git
-   ```
-3. Open the project folder in your IDE (**NetBeans**, IntelliJ IDEA, Eclipse, or VS Code).
-4. Compile and run `MainApp.java` (in NetBeans: right-click `MainApp.java` and select **Run File**).
-5. Follow the on-screen menu to log in and use the system.
 
-Or run from the terminal:
-```bash
-javac *.java
-java MainApp
-```
+### Requirements
+- **JDK** (version 11 or above)
+- **NetBeans IDE**
+
+### Steps (Download ZIP)
+1. On GitHub, select the `main` branch, click the green **Code** button, then click **Download ZIP**.
+2. Extract the ZIP file.
+3. In NetBeans, go to **File > New Project > Java with Ant > Java Application**, enter the project name `StudentReportSystem`, uncheck **Create Main Class**, then click **Finish**.
+4. Copy all `.java` files from the extracted folder into the project's `src` folder.
+5. Right-click the project and select **Clean and Build**.
+6. Right-click `MainApp.java` and select **Run File** (Shift+F6). The menu appears in the **Output** window.
 
 ## GitHub Workflow
 - `main`: final version of the code (all changes reviewed and approved)
