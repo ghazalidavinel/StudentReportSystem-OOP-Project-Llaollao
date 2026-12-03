@@ -1,26 +1,38 @@
+// 1. Class Declaration and Private Fields
+// public class is used to allow the other classes to access and create object 'User'
 public class User{
     private String userID;
     private String username;
     private String password;
     private String role;
-    // The purpose of using "private" is because we want to make sure the data stored inside 'USER' cannot be changed
+    // private is used to protect sensitive data (personal information) 
+    // so that the outside classes cannot easily gain access 
+    // if outside classes want to gain access, they need to use (GET/SET)
 
+    //Default Constructor (User())
+    //allows to create an empty User object before setting fields via 'setters' or 'file loading'
     public User(){
 
     }
 
+    //Parameterized Constructor = take input values inside brackets () to create User object with data right away
+    //'this.' is used to avoid name confusion
+    //it is because the name of the parameters is the same as the attributes.
     public User(String userID, String username, String password, String role){
         this.userID = userID;
         this.username = username;
         this.password = password;
         this.role = role;
-        // The purpose of 'this' refer to the attribute that is owned by an object so that it wont get confused if there is another parameter that use the same name
     }
 
+    // Getters & Setters
+    // 'get..' is used to when the outside classes want to access the private attributes
+    // so the other classes have to 'call' using 'get..'
         public String getUserID() {
            return userID;
     }
 
+    //'set..' is used to allow value changes using method public
     public void setUserID(String userID) {
         this.userID = userID;
     }
@@ -49,6 +61,9 @@ public class User{
         this.role = role;
     }
 
+    //Method toString()
+    // '@Override' replaces java default 'toString()' so printing a User shows readable text instead of memory code
+    //'password' is excluded to keep sensitive data safe
     @Override 
     public String toString(){
         return "User ID: " + userID + ", Username: " + username + ", Role: " + role;
