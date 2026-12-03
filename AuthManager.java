@@ -20,12 +20,12 @@ public class AuthManager {
 
   //Method signUp()
   //Register a new user if username is not taken
-  public boolean signUp(String userID, String username, String password, String role){
+  public boolean signUp(String userId, String username, String password, String role){
      // for loop is used before userList.add() to makesureif the username that want to be registered already exist or not.
     for (int i = 0; i < userList.size(); i++){
         User u = userList.get(i);
-        //used to check if the requested username already exist in userList
-     if (u.getUsername().equals(username)){
+        //check null safely before comparing names
+     if (u != null && u.getUsername() != null && u.getUsername().equals(username)){
         return false; // username already exist so it return false meaning the sign up fails.
      }
     }
@@ -33,7 +33,7 @@ public class AuthManager {
     //Creates new user object
     // after successfull registration, add it to the list
     // and back to the homepage successfully
-    User newUser = new User(userID, username, password, role);
+    User newUser = new User(userId, username, password, role);
     userList.add(newUser);
     return true;
   }
@@ -41,21 +41,25 @@ public class AuthManager {
   //Method Login
   //check the username and password against all user
   // if user matched, proceed login
-  //if not return null meaning fail.
-  public User login(String username, String password){
+  //if not return false meaning fail.
+  public boolean login(String username, String password){
     // loop through every user in the userList to find matching account
     for(int i = 0; i < userList.size(); i++){
         User u= userList.get(i);
         // Both username and password must match using && and .equals()
-        if(u.getUsername().equals(username) && u.getPassword().equals(password)){
+        if (u != null
+          && u.getUsername() != null
+          && u.getPassword() != null
+          && u.getUsername().equals(username)
+          && u.getPassword().equals(password)){
             currentUser = u; // save user as the active logged-in user
-            return u; // return the logged-in User object right away
+            return true; // login success and return true
         }
     }
 
     // it will return if the system checked and found no match data
     // meaning the login failed
-    return null; 
+    return false; 
   }
 
   //Session & List Helper Method (logout, isLoggedIn, getCurrentUser, getUserList, setUserList)
@@ -83,6 +87,11 @@ public class AuthManager {
 
   //replace userList with a given list of users (from txt. file)
   public void setUserList(ArrayList<User> users){
-    userList = users;
+    if (users != null){
+      userList = users;
+    } else {
+      userList = new ArrayList<User>();
+    }
+    
   }
 }

@@ -1,7 +1,7 @@
 // 1. Class Declaration and Private Fields
 // public class is used to allow the other classes to access and create object 'User'
 public class User{
-    private String userID;
+    private String userId;
     private String username;
     private String password;
     private String role;
@@ -18,8 +18,8 @@ public class User{
     //Parameterized Constructor = take input values inside brackets () to create User object with data right away
     //'this.' is used to avoid name confusion
     //it is because the name of the parameters is the same as the attributes.
-    public User(String userID, String username, String password, String role){
-        this.userID = userID;
+    public User(String userId, String username, String password, String role){
+        this.userId = userId;
         this.username = username;
         this.password = password;
         this.role = role;
@@ -28,13 +28,13 @@ public class User{
     // Getters & Setters
     // 'get..' is used to when the outside classes want to access the private attributes
     // so the other classes have to 'call' using 'get..'
-        public String getUserID() {
-           return userID;
+        public String getUserId() {
+           return userId;
     }
 
     //'set..' is used to allow value changes using method public
-    public void setUserID(String userID) {
-        this.userID = userID;
+    public void setUserId(String userId) {
+        this.userId = userId;
     }
 
     public String getUsername() {
@@ -66,7 +66,7 @@ public class User{
     //'password' is excluded to keep sensitive data safe
     @Override 
     public String toString(){
-        return "User ID: " + userID + ", Username: " + username + ", Role: " + role;
+        return "User ID: " + userId + ", Username: " + username + ", Role: " + role;
     }
     
 }
