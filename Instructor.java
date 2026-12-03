@@ -10,7 +10,6 @@
 /**
  * Instructor is a subclass of Person (inheritance).
  * It inherits id, name and email from Person and adds a department.
- * Member 2: Data Models Lead
  */
 public class Instructor extends Person {
     // Extra attribute that only an Instructor has
