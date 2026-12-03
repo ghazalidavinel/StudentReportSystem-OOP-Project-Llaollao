@@ -11,7 +11,6 @@
 /**
  * Person is the superclass (parent class) for Student and Instructor.
  * It stores the details that every person in the system shares.
- * Member 2: Data Models Lead
  */
 public class Person {
     // Attributes are private (encapsulation), so they can only be
